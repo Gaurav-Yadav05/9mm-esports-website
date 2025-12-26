@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9mm Esports Society</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="9mmEsports.css">
+    <!--<style>
+        :root {
+            --primary: #e21836;
+            --secondary: #111827;
+            --accent: #06b6d4;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #030712;
+            color: #f9fafb;
+            scroll-behavior: smooth;
+        }
+
+        .hero-gradient {
+            background: radial-gradient(ellipse at center, rgba(226, 24, 54, 0.3) 0%, rgba(3, 7, 18, 0.8) 70%);
+        }
+
+        .team-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(226, 24, 54, 0.2);
+        }
+
+        .game-icon:hover {
+            transform: scale(1.1);
+            filter: drop-shadow(0 0 10px var(--primary));
+        }
+
+        .nav-link::after {
+            content: '';
+            display: block;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: width .3s;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .sponsor-logo {
+            filter: grayscale(100%);
+            opacity: 0.7;
+            transition: all 0.3s;
+        }
+
+        .sponsor-logo:hover {
+            filter: grayscale(0);
+            opacity: 1;
+        }
+
+        .twitch-stream {
+            aspect-ratio: 16/9;
+            background: linear-gradient(135deg, #6441A5 0%, #2a0845 100%);
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: 0.5;
+            }
+        }
+
+        .animate-pulse {
+            animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+    </style>-->
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-gray-900/80 backdrop-blur-sm z-50 border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <div class="flex items-center space-x-2">
+                        <img src="9MM logo.png"
+                            alt="9mm Esports Society logo - minimalist black and red bullet with gaming controller silhouette"
+                            class="h-8 w-auto">
+                        <span class="text-white font-bold text-xl">9mm Esports</span>
+                    </div>
+                </div>
+                <div class="hidden md:ml-6 md:flex md:space-x-8">
+                    <a href="#home" class="text-white px-3 py-2 rounded-md text-sm font-medium nav-link">Home </a>
+                    <a href="#teams"
+                        class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium nav-link">Teams</a>
+                    <a href="#games"
+                        class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium nav-link">Games</a>
+                    <a href="#events"
+                        class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium nav-link">Events</a>
+                    <a href="#sponsors"
+                        class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium nav-link">Sponsors</a>
+                    <a href="#contact"
+                        class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium nav-link">Contact</a>
+                    <a href="#"
+                        class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium nav-link">Discord</a>
+                </div>
+                <div class="flex items-center">
+                    <button id="joinButton"
+                        class="bg-blue-600 hover:bg-red-700 text-white px-4 py-2 rounded-md text-sm font-medium">
+                        Join Now
+                    </button>
+                    <button
+                        class="md:hidden ml-4 inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-700 focus:outline-none">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-24 pb-36 hero-gradient">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="md:flex md:items-center md:justify-between">
+                <div class="md:w-1/2 space-y-6">
+                    <h1 class="text-4xl md:text-6xl font-bold leading-tight">
+                        Competitive Gaming.<br>
+                        <span class="text-red-600">Precision Play.</span>
+                    </h1>
+                    <p class="text-lg text-gray-300">
+                        9mm Esports Society represents competitive gaming excellence.
+                        Join our community of professional gamers, content creators,
+                        and esports enthusiasts.
+                    </p>
+                    <div class="flex space-x-4">
+                        <button class="bg-red-600 hover:bg-blue-700 text-white px-6 py-3 rounded-md font-medium">
+                            Explore Teams
+                        </button>
+                        <button
+                            class="bg-transparent hover:bg-green-700 border-2 border-gray-600 hover:bg-gray-800 text-white px-6 py-3 rounded-md font-medium">
+                            Watch Live
+                        </button>
+                    </div>
+                    <div class="flex items-center space-x-4 pt-4">
+                        <div class="flex -space-x-2">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/b5849936-8650-48fe-aade-f349ef130b7d.png"
+                                alt="Player avatar image - young male gamer with headphones"
+                                class="w-10 h-10 rounded-full border-2 border-gray-800">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/2ef74d7f-ee58-4dfa-9f74-88a56077e9c9.png"
+                                alt="Player avatar image - female gamer looking serious"
+                                class="w-10 h-10 rounded-full border-2 border-gray-800">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/2381982d-e11a-4512-8b1a-304685b731dc.png"
+                                alt="Player avatar image - male gamer smiling"
+                                class="w-10 h-10 rounded-full border-2 border-gray-800">
+                            <div
+                                class="w-10 h-10 rounded-full bg-gray-800 border-2 border-gray-700 flex items-center justify-center text-xs text-gray-400">
+                                +100
+                            </div>
+                        </div>
+                        <p class="text-sm text-gray-400">Join our growing community</p>
+                    </div>
+                </div>
+                <div class="hidden md:block md:w-1/2">
+                    <img src="grppic.jpg"
+                        alt="Esports team in competitive match setting with gaming rigs and focused expressions"
+                        class="rounded-1g shadow-2x1">
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+    <!-- Stats Section -->
+    <section class="py-16 bg-gradient-to-r from-gray-900 to-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <h3 class="text-4xl font-bold text-red-600">15+</h3>
+                    <p class="text-gray-400 mt-2">Tournaments Won</p>
+                </div>
+                <div class="text-center">
+                    <h3 class="text-4xl font-bold text-red-600">50+</h3>
+                    <p class="text-gray-400 mt-2">Active Players</p>
+                </div>
+                <div class="text-center">
+                    <h3 class="text-4xl font-bold text-red-600">10+</h3>
+                    <p class="text-gray-400 mt-2">Games Covered</p>
+                </div>
+                <div class="text-center">
+                    <h3 class="text-4xl font-bold text-red-600">5</h3>
+                    <p class="text-gray-400 mt-2">Pro Teams</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Teams Section -->
+    <section id="teams" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Our Competitive Teams</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">
+                    We field professional esports teams across multiple titles, competing at regional and international
+                    levels.
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Team Card 1 -->
+                <div class="bg-gray-800 rounded-lg overflow-hidden shadow-lg team-card transition-all duration-300">
+                    <div class="relative">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e7a6e252-3731-4ebc-9103-8997b9ecdb2e.png"
+                            alt="Counter-Strike team in action during tournament" class="w-full h-48 object-cover">
+                        <div class="absolute top-0 left-0 bg-red-600 px-3 py-1 text-white text-xs font-bold">
+                            ACTIVE
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">9mm Counter-Strike 2</h3>
+                        <p class="text-gray-400 mb-4">Our CS2 team competes in regional leagues and international
+                            qualifiers.</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-2">
+                                <span class="text-gray-500 text-sm">Region:</span>
+                                <span class="text-gray-300 text-sm">North America</span>
+                            </div>
+                            <div class="flex -space-x-2">
+                                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/dc15ad8d-5787-4066-abd0-9b72ca2d2009.png"
+                                    alt="CS:GO player avatar" class="w-8 h-8 rounded-full border-2 border-gray-700">
+                                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/c77db68a-4bd9-461a-bdb2-68b830679c33.png"
+                                    alt="CS:GO player avatar" class="w-8 h-8 rounded-full border-2 border-gray-700">
+                                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d64c3579-47c8-40a2-bfec-daec855fcca2.png"
+                                    alt="CS:GO player avatar" class="w-8 h-8 rounded-full border-2 border-gray-700">
+                                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/98120f9c-2631-468b-b175-ec4f0a9b84cd.png"
+                                    alt="CS:GO player avatar" class="w-8 h-8 rounded-full border-2 border-gray-700">
+                                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d79e8d0b-273d-44ee-b969-022292721ba1.png"
+                                    alt="CS:GO player avatar" class="w-8 h-8 rounded-full border-2 border-gray-700">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team Card 2 -->
+                <div class="bg-gray-800 rounded-lg overflow-hidden shadow-lg team-card transition-all duration-300">
+                    <div class="relative">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/9d1cde2a-8ca1-4df9-a0ef-eddf628d127b.png"
+                            alt="Valorant team celebrating victory" class="w-full h-48 object-cover">
+                        <div class="absolute top-0 left-0 bg-red-600 px-3 py-1 text-white text-xs font-bold">
+                            ACTIVE
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">9mm Valorant</h3>
+                        <p class="text-gray-400 mb-4">Ranked in the top 20 Indian teams with several LAN
+                            appearances in delhi .</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-2">
+                                <span class="text-gray-500 text-sm">Region:</span>
+                                <span class="text-gray-300 text-sm">India</span>
+                            </div>
+                            <div class="flex -space-x-2">
+                                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/3bef37cf-e9af-4a25-a2e7-b455edf2224e.png"
+                                    alt="Valorant player avatar" class="w-8 h-8 rounded-full border-2 border-gray-700">
+                                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/a67470e1-cba9-45cb-99b0-ac5d170058f9.png"
+                                    alt="Valorant player avatar" class="w-8 h-8 rounded-full border-2 border-gray-700">
+                                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e716ac53-954c-481f-825e-cb66ec150ab8.png"
+                                    alt="Valorant player avatar" class="w-8 h-8 rounded-full border-2 border-gray-700">
+                                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/cec597eb-26f3-4d1a-b04d-36bd9699e156.png"
+                                    alt="Valorant player avatar" class="w-8 h-8 rounded-full border-2 border-gray-700">
+                                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/20fbed8f-8c86-4295-a104-152f0cd80b1d.png"
+                                    alt="Valorant player avatar" class="w-8 h-8 rounded-full border-2 border-gray-700">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team Card 3 -->
+                <div class="bg-gray-800 rounded-lg overflow-hidden shadow-lg team-card transition-all duration-300">
+                    <div class="relative">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d6b7a91c-9492-41d1-be8f-c55ceea78229.png"
+                            alt="League of Legends team in strategy discussion" class="w-full h-48 object-cover">
+                        <div class="absolute top-0 left-0 bg-cyan-500 px-3 py-1 text-white text-xs font-bold">
+                            RECRUITING
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">9mm League</h3>
+                        <p class="text-gray-400 mb-4">Our emerging League of Legends team looking to compete in amateur
+                            circuits.</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-2">
+                                <span class="text-gray-500 text-sm">Region:</span>
+                                <span class="text-gray-300 text-sm">North India</span>
+                            </div>
+                            <div class="flex -space-x-2">
+                                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/2857dc9b-5cd3-49e7-84ba-13f1c22fb2b3.png"
+                                    alt="League of Legends player avatar"
+                                    class="w-8 h-8 rounded-full border-2 border-gray-700">
+                                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e4411ebc-9881-4c4b-9d77-30c3f973b737.png"
+                                    alt="League of Legends player avatar"
+                                    class="w-8 h-8 rounded-full border-2 border-gray-700">
+                                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/9d1841bc-f385-42b4-907a-eb6088325e81.png"
+                                    alt="League of Legends player avatar"
+                                    class="w-8 h-8 rounded-full border-2 border-gray-700">
+                                <div
+                                    class="w-8 h-8 rounded-full bg-gray-700 border-2 border-gray-600 flex items-center justify-center text-xs text-gray-400">
+                                    +2
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Games Section -->
+    <section id="games" class="py-20 bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Featured Games</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">
+                    We compete in these major esports titles and host community events.
+                </p>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6">
+                <!-- Game 1 -->
+                <div
+                    class="bg-gray-800 rounded-lg p-6 flex flex-col items-center text-center game-icon transition-all duration-300">
+                    <img src="bgmi.jpg" alt="" class="w-16 h-16 mb-4">
+                    <h3 class="font-medium">BGMI</h3>
+                    <p class="text-xs text-gray-500 mt-1">Active Team</p>
+                </div>
+                <!-- Game 2 -->
+                <div
+                    class="bg-gray-800 rounded-lg p-6 flex flex-col items-center text-center game-icon transition-all duration-300">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/8017752a-30b8-4839-b192-94198e4a2e2c.png"
+                        alt="Valorant logo" class="w-16 h-16 mb-4">
+                    <h3 class="font-medium">Valorant</h3>
+                    <p class="text-xs text-gray-500 mt-1">Active Team</p>
+                </div>
+                <!-- Game 3 -->
+                <div
+                    class="bg-gray-800 rounded-lg p-6 flex flex-col items-center text-center game-icon transition-all duration-300">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/a0df4455-90c7-4878-99e8-754f3ac3a78a.png"
+                        alt="League of Legends logo" class="w-16 h-16 mb-4">
+                    <h3 class="font-medium">LoL</h3>
+                    <p class="text-xs text-gray-500 mt-1">Recruiting</p>
+                </div>
+                <!-- Game 4 -->
+                <div
+                    class="bg-gray-800 rounded-lg p-6 flex flex-col items-center text-center game-icon transition-all duration-300">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e2dcb465-16a6-423d-8d6d-5c2b93385726.png"
+                        alt="Call of Duty logo" class="w-16 h-16 mb-4">
+                    <h3 class="font-medium">Call of Duty</h3>
+                    <p class="text-xs text-gray-500 mt-1">Community</p>
+                </div>
+                <!-- Game 5 -->
+                <div
+                    class="bg-gray-800 rounded-lg p-6 flex flex-col items-center text-center game-icon transition-all duration-300">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/113be499-a736-4a0c-bc59-4596912a31e6.png"
+                        alt="Apex Legends logo" class="w-16 h-16 mb-4">
+                    <h3 class="font-medium">Apex Legends</h3>
+                    <p class="text-xs text-gray-500 mt-1">Community</p>
+                </div>
+                <!-- Game 6 -->
+                <div
+                    class="bg-gray-800 rounded-lg p-6 flex flex-col items-center text-center game-icon transition-all duration-300">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/a05d5e3a-6826-491e-a64a-bd026446aa85.png"
+                        alt="Rocket League logo" class="w-16 h-16 mb-4">
+                    <h3 class="font-medium">Rocket League</h3>
+                    <p class="text-xs text-gray-500 mt-1">Community</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Upcoming Events</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">
+                    Join our upcoming tournaments, viewing parties, and community events.
+                </p>
+            </div>
+            <div class="space-y-4">
+                <!-- Event 1 -->
+                <div class="bg-gray-800 rounded-lg overflow-hidden flex flex-col md:flex-row">
+                    <div class="md:w-1/3">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/f5691345-5797-431c-bbe7-f6c8e37128c6.png"
+                            alt="Esports tournament stage setup with audience" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6 flex-1">
+                        <div class="flex justify-between items-start mb-2">
+                            <div>
+                                <h3 class="text-xl font-bold">NACSL Season 3 Finals</h3>
+                                <div class="flex items-center space-x-2 text-sm text-gray-400 mt-1">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>June 15-16, 2024</span>
+                                </div>
+                            </div>
+                            <span class="bg-red-600 text-white text-xs px-2 py-1 rounded">LIVE EVENT</span>
+                        </div>
+                        <p class="text-gray-400 mb-4">
+                            Our Valorant team competes in the North American Collegiate Series Finals for a $25,000
+                            prize pool.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-2">
+                                <i class="fas fa-map-marker-alt text-gray-500"></i>
+                                <span class="text-sm text-gray-300">Delhi, India </span>
+                            </div>
+                            <button
+                                class="bg-transparent border border-red-600 hover:bg-red-600 text-white px-4 py-1 rounded-md text-sm">
+                                More Info
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event 2 -->
+                <div class="bg-gray-800 rounded-lg overflow-hidden flex flex-col md:flex-row">
+                    <div class="md:w-1/3">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/61a7d6af-625f-4ce4-a5b6-8b437d3de36f.png"
+                            alt="Online gaming tournament setup with multiple monitors"
+                            class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6 flex-1">
+                        <div class="flex justify-between items-start mb-2">
+                            <div>
+                                <h3 class="text-xl font-bold">CS:GO Community Cup</h3>
+                                <div class="flex items-center space-x-2 text-sm text-gray-400 mt-1">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>July 5, 2024</span>
+                                </div>
+                            </div>
+                            <span class="bg-cyan-600 text-white text-xs px-2 py-1 rounded">ONLINE</span>
+                        </div>
+                        <p class="text-gray-400 mb-4">
+                            Open to all members! Compete in our monthly CS:GO tournament with prizes and scouting
+                            opportunities.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-2">
+                                <i class="fas fa-globe text-gray-500"></i>
+                                <span class="text-sm text-gray-300">Online</span>
+                            </div>
+                            <button
+                                class="bg-transparent border border-red-600 text-red-600 hover:bg-red-600 hover:text-white px-4 py-1 rounded-md text-sm">
+                                Register Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event 3 -->
+                <div class="bg-gray-800 rounded-lg overflow-hidden flex flex-col md:flex-row">
+                    <div class="md:w-1/3">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/c3edb6c9-5b5a-4cf9-b946-eb65ee5e1bb2.png"
+                            alt="Gaming lounge with multiple PCs and console setups" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6 flex-1">
+                        <div class="flex justify-between items-start mb-2">
+                            <div>
+                                <h3 class="text-xl font-bold">New Member Orientation</h3>
+                                <div class="flex items-center space-x-2 text-sm text-gray-400 mt-1">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>August 10, 2024</span>
+                                </div>
+                            </div>
+                            <span class="bg-yellow-600 text-white text-xs px-2 py-1 rounded">SOCIAL</span>
+                        </div>
+                        <p class="text-gray-400 mb-4">
+                            Meet the leadership team, learn about our programs, and connect with fellow gamers.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-2">
+                                <i class="fas fa-map-marker-alt text-gray-500"></i>
+                                <span class="text-sm text-gray-300">9mm HQ, Chicago</span>
+                            </div>
+                            <button
+                                class="bg-transparent border border-gray-600 hover:bg-gray-700 text-white px-4 py-1 rounded-md text-sm">
+                                RSVP
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Twitch Stream Section -->
+    <section class="py-20 bg-gradient-to-r from-gray-900 to-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-bold mb-4">Live Now</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">
+                    Watch our teams compete live on Twitch or catch up on past broadcasts.
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="twitch-stream rounded-lg overflow-hidden shadow-2xl relative">
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <div class="text-center">
+                            <i class="fas fa-play-circle text-5xl text-red-600 mb-3"></i>
+                            <p class="text-xl">9mm Valorant Team</p>
+                            <p class="text-gray-400">Live Tournament Match</p>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Recent Broadcasts</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-4">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/7f5bff88-ae9d-45be-b1ba-2e2d1ae01f24.png"
+                                alt="Video thumbnail of CS:GO match" class="w-24 h-14 rounded object-cover">
+                            <div>
+                                <h4 class="font-medium">9mm CS vs Titan Gaming</h4>
+                                <p class="text-sm text-gray-400">2 days ago • 1.2k views</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/f7255945-c780-4794-a1ee-2f7433013440.png"
+                                alt="Video thumbnail of Valorant coaching session"
+                                class="w-24 h-14 rounded object-cover">
+                            <div>
+                                <h4 class="font-medium">Weekly Coaching Session</h4>
+                                <p class="text-sm text-gray-400">5 days ago • 845 views</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/91db5d2a-6275-4a23-82b7-edc5f037b595.png"
+                                alt="Video thumbnail of LoL scrims" class="w-24 h-14 rounded object-cover">
+                            <div>
+                                <h4 class="font-medium">League Scrim Highlights</h4>
+                                <p class="text-sm text-gray-400">1 week ago • 1.5k views</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button
+                        class="mt-6 bg-gray-700 hover:bg-gray-600 text-white px-4 py-2 rounded-md flex items-center space-x-2">
+                        <i class="fab fa-twitch"></i>
+                        <span>View All Videos</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sponsors Section -->
+    <section id="sponsors" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Our Sponsors</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">
+                    Supported by these industry-leading brands who help make competitive gaming possible.
+                </p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="flex items-center justify-center p-6 bg-gray-800 rounded-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/40f3cf89-d925-4298-8bd8-4861c204f6e0.png"
+                        alt="HyperX gaming peripherals logo" class="max-h-12 sponsor-logo">
+                </div>
+                <div class="flex items-center justify-center p-6 bg-gray-800 rounded-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/9611157c-35e1-44ca-8c3e-a93fbfdb8f82.png"
+                        alt="Alienware gaming PCs logo" class="max-h-12 sponsor-logo">
+                </div>
+                <div class="flex items-center justify-center p-6 bg-gray-800 rounded-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/784c3092-04dd-400f-9b69-4533db2d1d73.png"
+                        alt="G Fuel energy drinks logo" class="max-h0-12 sponsor-logo">
+                </div>
+                <div class="flex items-center justify-center p-6 bg-gray-800 rounded-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/ed7ee980-b6c3-412c-a650-e87697918c23.png"
+                        alt="SteelSeries gaming gear logo" class="max-h-12 sponsor-logo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Join Section -->
+    <section class="py-20 bg-gradient-to-r from-blue-900 to-blue-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold mb-6">Ready To Join 9mm Esports?</h2>
+            <p class="text-gray-200 max-w-2xl mx-auto mb-8">
+                Whether you're a competitive player, content creator, or just looking for a gaming community, we have a
+                place for you.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                <button class="bg-white text-red-700 hover:bg-green-100 px-6 py-3 rounded-md font-medium">
+                    Apply For Team
+                </button>
+                <button
+                    class="bg-transparent border-2 border-white hover:bg-white/10 text-white px-6 py-3 rounded-md font-medium">
+                    Become A Member
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div>
+                    <h2 class="text-3xl font-bold mb-6">Get In Touch</h2>
+                    <p class="text-gray-400 mb-8">
+                        Have questions about our teams, events, or sponsorship opportunities?
+                        Fill out the form or reach out directly.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-red-600 p-3 rounded-full">
+                                <i class="fas fa-envelope text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Email</h4>
+                                <p class="text-gray-400">info@9mmesports.org</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-red-600 p-3 rounded-full">
+                                <i class="fas fa-map-marker-alt text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">HQ Address</h4>
+                                <p class="text-gray-400">
+                                    123 Gaming Avenue<br>
+                                    Delhi, pin 110001
+                                </p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-red-600 p-3 rounded-full">
+                                <i class="fas fa-clock text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Hours</h4>
+                                <p class="text-gray-400">
+                                    Monday-Friday: 10am-6pm<br>
+                                    Weekends: 12pm-8pm
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-8">
+                        <h4 class="font-bold mb-4">Follow Us</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="bg-gray-800 hover:bg-gray-700 p-3 rounded-full">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="bg-gray-800 hover:bg-gray-700 p-3 rounded-full">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="bg-gray-800 hover:bg-gray-700 p-3 rounded-full">
+                                <i class="fab fa-twitch"></i>
+                            </a>
+                            <a href="#" class="bg-gray-800 hover:bg-gray-700 p-3 rounded-full">
+                                <i class="fab fa-discord"></i>
+                            </a>
+                            <a href="#" class="bg-gray-800 hover:bg-gray-700 p-3 rounded-full">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-800 rounded-lg p-8">
+                    <form id="contactForm">
+                        <!-- CSRF token placeholder - remove if not using backend frameworks -->
+                        <div class="grid grid-cols-1 gap-6">
+                            <div>
+                                <label class="block text-gray-400 mb-2">Full Name</label>
+                                <input type="text" name="full_name"
+                                    class="w-full bg-gray-700 border border-gray-600 rounded-md px-4 py-2 text-white focus:outline-none focus:ring-2 focus:ring-red-600"
+                                    required>
+                            </div>
+                            <div>
+                                <label class="block text-gray-400 mb-2">Email Address</label>
+                                <input type="email" name="email"
+                                    class="w-full bg-gray-700 border border-gray-600 rounded-md px-4 py-2 text-white focus:outline-none focus:ring-2 focus:ring-red-600"
+                                    required>
+                            </div>
+                            <div>
+                                <label class="block text-gray-400 mb-2">Subject</label>
+                                <select name="subject"
+                                    class="w-full bg-gray-700 border border-gray-600 rounded-md px-4 py-2 text-white focus:outline-none focus:ring-2 focus:ring-red-600"
+                                    required>
+                                    <option>General Inquiry</option>
+                                    <option>Team Application</option>
+                                    <option>Sponsorship</option>
+                                    <option>Media/Press</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-gray-400 mb-2">Message</label>
+                                <textarea rows="4" name="message"
+                                    class="w-full bg-gray-700 border border-gray-600 rounded-md px-4 py-2 text-white focus:outline-none focus:ring-2 focus:ring-red-600"
+                                    required></textarea>
+                            </div>
+                            <div>
+                                <button type="submit"
+                                    class="bg-red-600 hover:bg-green-700 text-white px-6 py-3 rounded-md w-full font-medium">
+                                    Send Message
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 border-t border-gray-800 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/83cd38ae-6298-4ffb-86fa-f881c70261df.png"
+                            alt="9mm Esports Society logo" class="h-8 w-auto">
+                        <span class="text-white font-bold text-xl">9mm Esports</span>
+                    </div>
+                    <p class="text-gray-400">
+                        Precision gaming with competitive excellence since 2018.
+                    </p>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-400 hover:text-white">Home</a></li>
+                        <li><a href="#teams" class="text-gray-400 hover:text-white">Teams</a></li>
+                        <li><a href="#games" class="text-gray-400 hover:text-white">Games</a></li>
+                        <li><a href="#events" class="text-gray-400 hover:text-white">Events</a></li>
+                        <li><a href="#sponsors" class="text-gray-400 hover:text-white">Sponsors</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold mb-4">Teams</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">BGMI</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Valorant</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">League of Legends</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Call of Duty</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Apex Legends</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold mb-4">Newsletter</h3>
+                    <p class="text-gray-400 mb-4">
+                        Get exclusive updates on tournaments, scrims, and community events.
+                    </p>
+                    <div class="flex">
+                        <input type="email" placeholder="Your email"
+                            class="bg-gray-800 text-white px-4 py-2 rounded-l-md flex-1 focus:outline-none focus:ring-2 focus:ring-red-600">
+                        <button class="bg-red-600 hover:bg-red-700 text-white px-4 py-2 rounded-r-md">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400">
+                    © 2025 9mm Esports Society. All rights reserved.
+                </p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="https://twitter.com/9mmEsports" class="text-gray-400 hover:text-white">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white">
+                        <i class="fab fa-twitch"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white">
+                        <i class="fab fa-discord"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Mobile menu toggle
+        document.addEventListener('DOMContentLoaded', function () {
+            const mobileMenuButton = document.querySelector('.md\\:hidden');
+            const mobileMenu = document.querySelector('.md\\:flex');
+
+            if (mobileMenuButton) {
+                mobileMenuButton.addEventListener('click', function () {
+                    mobileMenu.classList.toggle('hidden');
+                });
+            }
+
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+
+            // Active nav link based on scroll position
+            window.addEventListener('scroll', function () {
+                const sections = document.querySelectorAll('section');
+                const navLinks = document.querySelectorAll('.nav-link');
+
+                let currentSection = '';
+
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.clientHeight;
+
+                    if (window.scrollY >= sectionTop - 200) {
+                        currentSection = section.getAttribute('id');
+                    }
+                });
+
+                navLinks.forEach(link => {
+                    link.classList.remove('text-white');
+                    link.classList.add('text-gray-300');
+
+                    if (link.getAttribute('href') === `#${currentSection}`) {
+                        link.classList.remove('text-gray-300');
+                        link.classList.add('text-white');
+                    }
+                });
+            });
+
+            // Form submission handling
+            const contactForm = document.getElementById('contactForm');
+            if (contactForm) {
+                contactForm.addEventListener('submit', async function (e) {
+                    e.preventDefault();
+
+                    try {
+                        const response = await fetch('YOUR_BACKEND_ENDPOINT', {
+                            method: 'POST',
+                            headers: {
+                                'Content-Type': 'application/json',
+                                'Authorization': 'Bearer YOUR_AUTH_TOKEN' // Replace with your auth method
+                            },
+                            body: JSON.stringify({
+                                name: contactForm.full_name.value,
+                                email: contactForm.email.value,
+                                subject: contactForm.subject.value,
+                                message: contactForm.message.value
+                            })
+                        });
+
+                        if (response.ok) {
+                            alert('Message sent successfully!');
+                            contactForm.reset();
+                        } else {
+                            throw new Error('Failed to send message');
+                        }
+                    } catch (error) {
+                        console.error('Error:', error);
+                        alert('Error sending message. Please try again.');
+                    }
+                });
+            }
+
+            // Twitch embed would go here if using actual API
+        });
+    </script>
+    
+</body>
+
+</html>

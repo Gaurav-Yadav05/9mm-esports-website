@@ -1,0 +1,71 @@
+:root {
+            --primary: #e21836;
+            --secondary: #111827;
+            --accent: #06b6d4;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #030712;
+            color: #f9fafb;
+            scroll-behavior: smooth;
+        }
+
+        .hero-gradient {
+            background: radial-gradient(ellipse at center, rgba(226, 24, 54, 0.3) 0%, rgba(3, 7, 18, 0.8) 70%);
+        }
+
+        .team-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(226, 24, 54, 0.2);
+        }
+
+        .game-icon:hover {
+            transform: scale(1.1);
+            filter: drop-shadow(0 0 10px var(--primary));
+        }
+
+        .nav-link::after {
+            content: '';
+            display: block;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: width .3s;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .sponsor-logo {
+            filter: grayscale(100%);
+            opacity: 0.7;
+            transition: all 0.3s;
+        }
+
+        .sponsor-logo:hover {
+            filter: grayscale(0);
+            opacity: 1;
+        }
+
+        .twitch-stream {
+            aspect-ratio: 16/9;
+            background: linear-gradient(135deg, #6441A5 0%, #2a0845 100%);
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: 0.5;
+            }
+        }
+
+        .animate-pulse {
+            animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
